@@ -1,0 +1,15 @@
+{
+  "name": "vmware-vnc-control",
+  "owner": {
+    "name": "elemosecurity",
+    "url": "https://github.com/dboudreau00"
+  },
+  "description": "VMware Workstation VM control for Claude Code.",
+  "plugins": [
+    {
+      "name": "vmware-vnc-control",
+      "source": "./",
+      "description": "Keyboard, mouse and screen over VNC, vmrun guest operations, .vmx edits, serial consoles, unattended VM builds, kernel debugging and memory capture for VMware Workstation."
+    }
+  ]
+}

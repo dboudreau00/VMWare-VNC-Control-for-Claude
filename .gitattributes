@@ -1,0 +1,12 @@
+# LF everywhere: a CRLF shebang makes the kernel look for "python3\r".
+* text=auto eol=lf
+
+# cmd.exe misreads labels and goto in LF-only batch files.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+*.png binary
+*.iso binary
+*.flp binary
+*.img binary
+*.vmdk binary

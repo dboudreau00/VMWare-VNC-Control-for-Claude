@@ -1,0 +1,28 @@
+{
+  "name": "vmware-vnc-control",
+  "version": "2.0.0",
+  "description": "Drive VMware Workstation VMs from Claude Code: keyboard, mouse and screen over VNC below the guest OS, vmrun guest operations with captured output, safe .vmx edits, serial consoles, unattended VM builds, kernel debugging and memory capture. Python 3 standard library only.",
+  "author": {
+    "name": "elemosecurity",
+    "url": "https://github.com/dboudreau00"
+  },
+  "homepage": "https://github.com/dboudreau00/VMWare-VNC-Control-for-Claude",
+  "repository": "https://github.com/dboudreau00/VMWare-VNC-Control-for-Claude",
+  "license": "MIT",
+  "keywords": [
+    "vmware",
+    "workstation",
+    "vmrun",
+    "vmcli",
+    "vnc",
+    "rfb",
+    "virtual-machine",
+    "vmx",
+    "serial-console",
+    "cloud-init",
+    "autounattend",
+    "kernel-debugging",
+    "memory-forensics",
+    "test-lab"
+  ]
+}
